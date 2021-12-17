@@ -54,7 +54,7 @@ Tipo de Ação
  - Transições de status (Aprovada, Reprovada)  
  - Disparos (Disparado e-mail, disparado discord)  
 
-**DISPAROS**  
+**DISPAROS**  (acho interessante manter o histórico das mensagens disparadas no banco)
 Modal  
 Timestamp  
 Conteúdo  
