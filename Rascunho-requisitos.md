@@ -27,31 +27,33 @@
 
 Tudo tem data de criação e atualização e id de usuário que criou.
 
-**VAGA**
-Recrutador (e dados adicionais deste)
-Descrição
-Tags
-Status (máquina de estado)
-Datas (criação)
+**VAGA**  
+Recrutador (e dados adicionais deste)  
+Descrição  
+Tags  
+Status (máquina de estado)  
+Datas (criação)  
 
-**ESTADOS DA VAGA**
-Em avaliação
-Cancelada (pelo recrutador)
-Aprovada (pelo avaliador)
-Reprovada (pelo avaliador)
+A vaga possui uma "máquina de estados / workflow".
 
-(não vai haver conceito de "expiração de vaga", envio único de notificações)
+**ESTADOS DA VAGA**  
+Em avaliação  
+Cancelada (pelo recrutador)  
+Aprovada (pelo avaliador)  
+Reprovada (pelo avaliador)  
 
-**LOG DA VAGA (histórico de ações da vaga)**
-Timestamp
-Usuário
-Tipo de Ação
- - Criada
- - Transições de status (Aprovada, Reprovada)
- - Disparos (Disparado e-mail, disparado discord)
+(não vai haver conceito de "expiração de vaga", envio único de notificações)  
 
-**DISPAROS**
-Modal
-Timestamp
-Conteúdo
-Destino...
+**LOG DA VAGA (histórico de ações da vaga)**  
+Timestamp  
+Usuário  
+Tipo de Ação  
+ - Criada  
+ - Transições de status (Aprovada, Reprovada)  
+ - Disparos (Disparado e-mail, disparado discord)  
+
+**DISPAROS**  
+Modal  
+Timestamp  
+Conteúdo  
+Destino...  
