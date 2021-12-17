@@ -1,4 +1,4 @@
 Verificar páginas ao lado -->
 
-[[Wiki vs. Issues vas. Projects]]
+[[Wiki vs. Issues vs. Projects]]  
 [[Rascunho requisitos]]
