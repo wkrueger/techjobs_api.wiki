@@ -3,6 +3,7 @@
 - Recrutador submete a vaga em página pública
 - Acesso interno
     - Avaliação da vaga (pelos avaliadores)
+      - Aprova/reprova
       - Comentários
     - Avaliadores também podem criar vagas
 - Disparos
