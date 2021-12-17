@@ -35,7 +35,7 @@ Recrutador (e dados adicionais deste)
 Descrição  
 Tags  
 Status (máquina de estado)  
-Datas (criação)  
+Comentários (lista)  
 
 A vaga possui uma "máquina de estados / workflow".
 
