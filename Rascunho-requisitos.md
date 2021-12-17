@@ -26,7 +26,7 @@
 
 ## Entidades (rascunho)
 
-(isto não é uma especificação de quais tabelas vai ter ou exatamente quais campos elas possuirão, é apenas um rascunho que não é pra ser seguido à risca)
+(isto não é uma especificação exata, apenas um guia)
 
 Tudo tem data de criação e atualização e id de usuário que criou.
 
