@@ -24,6 +24,11 @@
 - Disparo de email
 - Disparo de mensagem discord
 
+Mais...
+
+- Mensagens de erro em português
+  - Unique key constraint
+
 ## Entidades (rascunho)
 
 (isto não é uma especificação exata, apenas um guia)
