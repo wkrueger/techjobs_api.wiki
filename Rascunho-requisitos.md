@@ -64,7 +64,7 @@ Tipo de Ação
  - Transições de status (Aprovada, Reprovada)  
  - Disparos (Disparado e-mail, disparado discord)
 
-**TAG DA VAGA**
+**TAG DA VAGA**  
 Nome  
 Tipo
   - Tipo de contratação (clt pj)
