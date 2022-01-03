@@ -75,7 +75,7 @@ Tipo
 
 Requisito: Exigir na vaga ao menos 1 tag de tipo experiência, 1 tipo de contratação e 1 local de trabalho. Pode ter mais de 1 de cada tipo.
 
-**COMENTÁRIOS**
+**COMENTÁRIOS**  
 Comunicação interna dos avaliadores. Texto livre + usuário + timestamp.
 
 
