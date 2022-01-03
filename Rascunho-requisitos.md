@@ -33,6 +33,8 @@ Mais...
 
 Link complementar google drive: https://docs.google.com/document/d/1hrbZnTeRV-PXyqZlpcKmJaU2NCmX51NLtljznjlk_3Y/edit#heading=h.j8931ty71ggc
 
+Sugestão de exemplo: React vagas brasil - https://github.com/react-brasil/vagas/labels
+
 (isto não é uma especificação exata, apenas um guia)
 
 Tudo tem data de criação e atualização e id de usuário que criou.
