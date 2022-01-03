@@ -31,6 +31,8 @@ Mais...
 
 ## Entidades (rascunho)
 
+Link complementar google drive: https://docs.google.com/document/d/1hrbZnTeRV-PXyqZlpcKmJaU2NCmX51NLtljznjlk_3Y/edit#heading=h.j8931ty71ggc
+
 (isto não é uma especificação exata, apenas um guia)
 
 Tudo tem data de criação e atualização e id de usuário que criou.
