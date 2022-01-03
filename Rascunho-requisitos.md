@@ -42,7 +42,7 @@ Tudo tem data de criação e atualização e id de usuário que criou.
 **VAGA**  
 Recrutador (e dados adicionais deste)  
 Descrição  
-Tags  
+Tags (many to many)
 Status (máquina de estado)  
 Comentários (lista)  
 
@@ -62,7 +62,23 @@ Usuário
 Tipo de Ação  
  - Criada  
  - Transições de status (Aprovada, Reprovada)  
- - Disparos (Disparado e-mail, disparado discord)  
+ - Disparos (Disparado e-mail, disparado discord)
+
+**TAG DA VAGA**
+Nome  
+Tipo
+  - Tipo de contratação (clt pj)
+  - Experiência (jr sr pleno outro)
+  - Local de trabalho (presencial remoto)
+  - Tecnologia ou tipo de cargo (preenchimento livre. Ex: python, tech lead...)
+  - Outro
+
+Requisito: Exigir na vaga ao menos 1 tag de tipo experiência, 1 tipo de contratação e 1 local de trabalho. Pode ter mais de 1 de cada tipo.
+
+**COMENTÁRIOS**
+Comunicação interna dos avaliadores. Texto livre + usuário + timestamp.
+
+
 
 **DISPAROS**  (acho interessante manter o histórico das mensagens disparadas no banco)  
 Modal  
