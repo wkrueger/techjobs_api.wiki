@@ -31,7 +31,7 @@ Mais...
 
 **Requisitos secundários:**
 
-  - Permitir ao recrutador editar posts recém-criados
+  - Permitir ao recrutador editar posts recém-criados [issue #11](../../issues/11)
     - Mais complicado do que parece, seria necessário associar o acesso a um "guest user" criado no momento da postagem;
     - Guest user ficaria salvo no navegador ou via cookie ou via registro ativo pelo frontend;
 
