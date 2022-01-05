@@ -29,6 +29,12 @@ Mais...
 - Mensagens de erro em português
   - Unique key constraint
 
+**Requisitos secundários:**
+
+  - Permitir ao recrutador editar posts recém-criados
+    - Mais complicado do que parece, seria necessário associar o acesso a um "guest user" criado no momento da postagem;
+    - Guest user ficaria salvo no navegador ou via cookie ou via registro ativo pelo frontend;
+
 ## Entidades (rascunho)
 
 Link complementar google drive: https://docs.google.com/document/d/1hrbZnTeRV-PXyqZlpcKmJaU2NCmX51NLtljznjlk_3Y/edit#heading=h.j8931ty71ggc
